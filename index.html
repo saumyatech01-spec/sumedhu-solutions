@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sumedhu Solutions – Best Solar Panel Installation in Odisha | PM Surya Ghar Yojana</title>
+  <meta name="description" content="Sumedhu Solutions is Odisha's trusted solar panel installation company. Residential, commercial solar, net metering, AMC & PM Surya Ghar Yojana subsidy assistance in Bhubaneswar, Cuttack, and across Odisha." />
+  <meta name="keywords" content="solar panel installation Odisha, solar company Bhubaneswar, best solar installer Odisha, PM Surya Ghar Yojana Odisha, solar energy Odisha, rooftop solar Bhubaneswar" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="Sumedhu Solutions – Solar Energy Experts in Odisha" />
+  <meta property="og:description" content="Powering Odisha with Clean Solar Energy. Get residential and commercial solar installations, subsidies & AMC services." />
+  <meta property="og:type" content="website" />
+  <!-- Schema Markup: Local Business -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Sumedhu Solutions",
+    "description": "Solar panel installation company in Odisha offering residential, commercial, net metering, AMC, and PM Surya Ghar Yojana guidance.",
+    "telephone": "+91-7751033858",
+    "email": "info@sumedhu.in",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Niali, Cuttack",
+      "addressRegion": "Odisha",
+      "addressCountry": "IN"
+    },
+    "areaServed": ["Bhubaneswar", "Cuttack", "Puri", "Berhampur", "Rourkela", "Odisha"],
+    "url": "https://www.sumedhu.in",
+    "sameAs": ["https://www.facebook.com/sumedhu", "https://wa.me/917751033858"]
+  }
+  </script>
+  <!-- Google Analytics — replace G-XXXXXXXXXX with your Measurement ID -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  <style>
+    /* ===== CSS RESET & ROOT ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --orange: #F97316;
+      --yellow: #FBBF24;
+      --green: #16A34A;
+      --white: #FFFFFF;
+      --light-bg: #FFF7ED;
+      --dark: #1C1C1E;
+      --gray: #6B7280;
+      --light-gray: #F3F4F6;
+      --radius: 12px;
+      --shadow: 0 4px 24px rgba(0,0,0,0.08);
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Segoe UI', Arial, sans-serif; color: var(--dark); background: var(--white); line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+    img { max-width: 100%; display: block; }
+
+    /* ===== NAV ===== */
+    nav {
+      position: sticky; top: 0; z-index: 999;
+      background: var(--white);
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+      padding: 0 5%;
+      display: flex; align-items: center; justify-content: space-between;
+      height: 68px;
+    }
+    .logo { display: flex; align-items: center; gap: 10px; font-size: 1.3rem; font-weight: 700; color: var(--orange); }
+    .logo-icon { width: 44px; height: 44px; background: linear-gradient(135deg,var(--yellow),var(--orange)); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 22px; }
+    .nav-links { display: flex; gap: 28px; list-style: none; }
+    .nav-links a { font-weight: 500; font-size: 0.95rem; color: var(--dark); transition: color 0.2s; }
+    .nav-links a:hover { color: var(--orange); }
+    .nav-cta { background: var(--orange); color: var(--white); padding: 10px 22px; border-radius: 30px; font-weight: 600; font-size: 0.9rem; transition: background 0.2s; }
+    .nav-cta:hover { background: #ea6c00; }
+    .hamburger { display: none; font-size: 26px; cursor: pointer; color: var(--orange); background: none; border: none; }
+
+    /* ===== HERO ===== */
+    #home {
+      background: linear-gradient(135deg, #FFF7ED 0%, #FEF3C7 50%, #DCFCE7 100%);
+      padding: 80px 5% 60px;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 40px; flex-wrap: wrap;
+      min-height: 560px;
+    }
+    .hero-text { max-width: 580px; }
+    .hero-badge { display: inline-block; background: var(--orange); color: #fff; font-size: 0.78rem; font-weight: 600; border-radius: 30px; padding: 5px 14px; margin-bottom: 18px; letter-spacing: 0.5px; }
+    .hero-title { font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; line-height: 1.15; margin-bottom: 18px; color: var(--dark); }
+    .hero-title span { color: var(--orange); }
+    .hero-sub { font-size: 1.05rem; color: var(--gray); margin-bottom: 32px; max-width: 480px; }
+    .btn-primary { background: var(--orange); color: #fff; padding: 14px 32px; border-radius: 30px; font-size: 1rem; font-weight: 700; border: none; cursor: pointer; transition: background 0.2s, transform 0.15s; display: inline-block; }
+    .btn-primary:hover { background: #ea6c00; transform: translateY(-2px); }
+    .btn-secondary { background: transparent; border: 2px solid var(--orange); color: var(--orange); padding: 12px 28px; border-radius: 30px; font-size: 1rem; font-weight: 600; cursor: pointer; transition: all 0.2s; display: inline-block; margin-left: 14px; }
+    .btn-secondary:hover { background: var(--orange); color: #fff; }
+    .hero-image { flex: 1; min-width: 260px; max-width: 460px; }
+    .hero-img-box { background: linear-gradient(135deg, var(--orange), var(--yellow)); border-radius: 24px; height: 320px; display: flex; align-items: center; justify-content: center; font-size: 7rem; box-shadow: 0 16px 40px rgba(249,115,22,0.25); }
+
+    /* ===== TRUST BADGES ===== */
+    .trust-bar { background: var(--dark); color: #fff; padding: 18px 5%; display: flex; flex-wrap: wrap; gap: 20px; align-items: center; justify-content: space-around; font-size: 0.88rem; }
+    .trust-item { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+    .trust-icon { font-size: 1.3rem; }
+
+    /* ===== SECTION COMMON ===== */
+    section { padding: 70px 5%; }
+    .section-tag { color: var(--orange); font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 10px; }
+    .section-title { font-size: clamp(1.6rem, 3vw, 2.3rem); font-weight: 800; margin-bottom: 14px; }
+    .section-sub { color: var(--gray); max-width: 560px; margin-bottom: 48px; font-size: 1rem; }
+    .center { text-align: center; }
+    .center .section-sub { margin-left: auto; margin-right: auto; }
+
+    /* ===== SERVICES ===== */
+    #services { background: var(--light-bg); }
+    .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+    .service-card { background: var(--white); border-radius: var(--radius); padding: 28px 24px; box-shadow: var(--shadow); transition: transform 0.2s, box-shadow 0.2s; border-top: 4px solid var(--orange); }
+    .service-card:hover { transform: translateY(-6px); box-shadow: 0 12px 32px rgba(0,0,0,0.12); }
+    .service-icon { font-size: 2.4rem; margin-bottom: 14px; }
+    .service-card h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 10px; }
+    .service-card p { color: var(--gray); font-size: 0.92rem; }
+
+    /* ===== WHY CHOOSE ===== */
+    #about { background: var(--white); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+    .about-img-box { background: linear-gradient(135deg, #FEF3C7, #DCFCE7); border-radius: 24px; height: 360px; display: flex; align-items: center; justify-content: center; font-size: 8rem; }
+    .stats-row { display: flex; gap: 28px; margin: 28px 0; flex-wrap: wrap; }
+    .stat-box { background: var(--light-bg); border-radius: var(--radius); padding: 18px 22px; text-align: center; flex: 1; min-width: 100px; }
+    .stat-number { font-size: 1.8rem; font-weight: 800; color: var(--orange); }
+    .stat-label { font-size: 0.8rem; color: var(--gray); font-weight: 600; }
+    .about-points { list-style: none; display: flex; flex-direction: column; gap: 12px; margin-top: 10px; }
+    .about-points li { display: flex; align-items: flex-start; gap: 10px; font-size: 0.95rem; }
+    .check { color: var(--green); font-size: 1.1rem; margin-top: 2px; flex-shrink: 0; }
+
+    /* ===== SOLAR CALCULATOR ===== */
+    #calculator { background: linear-gradient(135deg, var(--orange), var(--yellow)); color: var(--white); }
+    #calculator .section-title, #calculator .section-sub { color: var(--white); }
+    #calculator .section-tag { color: rgba(255,255,255,0.8); }
+    .calc-box { background: rgba(255,255,255,0.15); backdrop-filter: blur(10px); border-radius: 20px; padding: 36px; max-width: 620px; margin: 0 auto; border: 1px solid rgba(255,255,255,0.3); }
+    .calc-row { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 18px; }
+    .calc-field label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px; color: rgba(255,255,255,0.9); }
+    .calc-field input, .calc-field select { width: 100%; padding: 11px 14px; border-radius: 8px; border: none; font-size: 0.95rem; background: rgba(255,255,255,0.95); color: var(--dark); }
+    .calc-result { background: var(--white); color: var(--dark); border-radius: 12px; padding: 20px; margin-top: 18px; display: none; }
+    .calc-result.show { display: block; }
+    .result-row { display: flex; justify-content: space-between; padding: 8px 0; border-bottom: 1px solid var(--light-gray); font-size: 0.95rem; }
+    .result-row:last-child { border: none; font-weight: 700; color: var(--green); font-size: 1.05rem; }
+
+    /* ===== PROJECTS GALLERY ===== */
+    #projects { background: var(--light-gray); }
+    .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .gallery-card { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); background: var(--white); }
+    .gallery-img { height: 200px; background: linear-gradient(135deg, #FEF3C7, #FED7AA); display: flex; align-items: center; justify-content: center; font-size: 4rem; }
+    .gallery-info { padding: 16px; }
+    .gallery-info h4 { font-size: 1rem; font-weight: 700; margin-bottom: 4px; }
+    .gallery-info p { color: var(--gray); font-size: 0.85rem; }
+    .gallery-tag { display: inline-block; background: var(--light-bg); color: var(--orange); font-size: 0.75rem; font-weight: 600; border-radius: 20px; padding: 3px 10px; margin-top: 8px; }
+
+    /* ===== TESTIMONIALS ===== */
+    #testimonials { background: var(--white); }
+    .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+    .testi-card { background: var(--light-bg); border-radius: var(--radius); padding: 26px; border-left: 4px solid var(--orange); }
+    .stars { color: var(--yellow); font-size: 1.1rem; margin-bottom: 10px; }
+    .testi-text { font-style: italic; color: var(--dark); font-size: 0.95rem; margin-bottom: 14px; }
+    .testi-author { display: flex; align-items: center; gap: 12px; }
+    .testi-avatar { width: 44px; height: 44px; border-radius: 50%; background: linear-gradient(135deg, var(--orange), var(--yellow)); display: flex; align-items: center; justify-content: center; font-size: 1.2rem; color: var(--white); font-weight: 700; flex-shrink: 0; }
+    .testi-name { font-weight: 700; font-size: 0.92rem; }
+    .testi-location { color: var(--gray); font-size: 0.8rem; }
+
+    /* ===== BLOG ===== */
+    #blog { background: var(--light-gray); }
+    .blog-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px; }
+    .blog-card { background: var(--white); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); transition: transform 0.2s; }
+    .blog-card:hover { transform: translateY(-4px); }
+    .blog-img { height: 160px; background: linear-gradient(135deg, #DCFCE7, #FEF3C7); display: flex; align-items: center; justify-content: center; font-size: 3rem; }
+    .blog-body { padding: 20px; }
+    .blog-tag { display: inline-block; background: var(--light-bg); color: var(--orange); font-size: 0.75rem; font-weight: 600; border-radius: 20px; padding: 3px 10px; margin-bottom: 8px; }
+    .blog-body h3 { font-size: 1rem; font-weight: 700; margin-bottom: 8px; line-height: 1.4; }
+    .blog-body p { color: var(--gray); font-size: 0.87rem; }
+    .blog-meta { color: var(--gray); font-size: 0.8rem; margin-top: 10px; }
+
+    /* ===== SUBSIDY BANNER ===== */
+    .subsidy-banner { background: linear-gradient(135deg, var(--green), #15803d); color: var(--white); border-radius: 20px; padding: 36px 40px; display: flex; align-items: center; justify-content: space-between; gap: 20px; flex-wrap: wrap; margin: 0 5%; }
+    .subsidy-banner h2 { font-size: 1.5rem; font-weight: 800; margin-bottom: 8px; }
+    .subsidy-banner p { font-size: 0.95rem; opacity: 0.9; max-width: 480px; }
+    .btn-white { background: var(--white); color: var(--green); padding: 13px 28px; border-radius: 30px; font-size: 0.95rem; font-weight: 700; white-space: nowrap; }
+
+    /* ===== CONTACT ===== */
+    #contact { background: var(--light-bg); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; }
+    .contact-info h3 { font-size: 1.4rem; font-weight: 700; margin-bottom: 20px; }
+    .contact-item { display: flex; gap: 14px; margin-bottom: 20px; }
+    .contact-item-icon { width: 44px; height: 44px; border-radius: 50%; background: var(--orange); display: flex; align-items: center; justify-content: center; font-size: 1.2rem; flex-shrink: 0; }
+    .contact-item-text strong { display: block; font-size: 0.85rem; color: var(--gray); margin-bottom: 2px; }
+    .contact-item-text span { font-weight: 600; }
+    .wa-btn { display: flex; align-items: center; gap: 10px; background: #25D366; color: #fff; padding: 14px 22px; border-radius: 30px; font-weight: 700; font-size: 1rem; margin-top: 20px; width: fit-content; transition: background 0.2s; }
+    .wa-btn:hover { background: #1fbc59; }
+    .map-box { border-radius: var(--radius); overflow: hidden; height: 220px; margin-top: 20px; background: var(--light-gray); border: 2px solid #e5e7eb; display: flex; align-items: center; justify-content: center; color: var(--gray); font-size: 0.9rem; text-align: center; padding: 20px; }
+    .contact-form { background: var(--white); border-radius: 20px; padding: 32px; box-shadow: var(--shadow); }
+    .contact-form h3 { font-size: 1.3rem; font-weight: 700; margin-bottom: 20px; }
+    .form-group { margin-bottom: 16px; }
+    .form-group label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 6px; color: var(--gray); }
+    .form-group input, .form-group select, .form-group textarea { width: 100%; padding: 11px 14px; border: 2px solid #e5e7eb; border-radius: 8px; font-size: 0.95rem; transition: border-color 0.2s; background: #fafafa; }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--orange); background: #fff; }
+    .form-group textarea { height: 100px; resize: vertical; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .submit-btn { width: 100%; background: var(--orange); color: #fff; padding: 14px; border-radius: 30px; font-size: 1rem; font-weight: 700; border: none; cursor: pointer; transition: background 0.2s; margin-top: 6px; }
+    .submit-btn:hover { background: #ea6c00; }
+
+    /* ===== FOOTER ===== */
+    footer { background: var(--dark); color: var(--white); padding: 50px 5% 20px; }
+    .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 36px; margin-bottom: 36px; }
+    .footer-brand p { color: #9CA3AF; font-size: 0.88rem; margin-top: 10px; max-width: 280px; }
+    .footer-col h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 14px; color: var(--orange); }
+    .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .footer-col ul li a { color: #9CA3AF; font-size: 0.87rem; transition: color 0.2s; }
+    .footer-col ul li a:hover { color: var(--orange); }
+    .footer-bottom { border-top: 1px solid #374151; padding-top: 20px; text-align: center; color: #6B7280; font-size: 0.82rem; }
+
+    /* ===== WHATSAPP FLOAT ===== */
+    .wa-float { position: fixed; bottom: 24px; right: 24px; z-index: 998; background: #25D366; color: #fff; width: 58px; height: 58px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.8rem; box-shadow: 0 4px 20px rgba(37,211,102,0.5); transition: transform 0.2s; }
+    .wa-float:hover { transform: scale(1.12); }
+    .wa-tooltip { position: absolute; right: 68px; background: var(--dark); color: #fff; padding: 6px 12px; border-radius: 8px; font-size: 0.8rem; white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity 0.2s; }
+    .wa-float:hover .wa-tooltip { opacity: 1; }
+
+    /* ===== MOBILE ===== */
+    @media (max-width: 768px) {
+      .nav-links { display: none; flex-direction: column; position: absolute; top: 68px; left: 0; right: 0; background: var(--white); padding: 20px 5%; box-shadow: 0 8px 24px rgba(0,0,0,0.1); gap: 16px; }
+      .nav-links.open { display: flex; }
+      .hamburger { display: block; }
+      .nav-cta { display: none; }
+      #home { flex-direction: column; padding: 50px 5% 40px; min-height: auto; }
+      .hero-image { max-width: 100%; }
+      .about-grid { grid-template-columns: 1fr; }
+      .calc-row { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .subsidy-banner { text-align: center; justify-content: center; }
+    }
+    @media (max-width: 480px) {
+      .footer-grid { grid-template-columns: 1fr; }
+      .stats-row { gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===== NAVIGATION ===== -->
+<nav>
+  <a href="#home" class="logo">
+    <div class="logo-icon">☀️</div>
+    <span>Sumedhu Solutions</span>
+  </a>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">☰</button>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#testimonials">Testimonials</a></li>
+    <li><a href="#blog">Blog</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a href="#contact" class="nav-cta">Get Free Quote</a>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="home">
+  <div class="hero-text">
+    <span class="hero-badge">🌟 Odisha's Most Trusted Solar Company</span>
+    <h1 class="hero-title">Powering Odisha with<br/><span>Clean Solar Energy</span></h1>
+    <p class="hero-sub">From rooftop installations to commercial solar farms — Sumedhu Solutions delivers reliable, affordable solar energy with full PM Surya Ghar Yojana subsidy assistance across Odisha.</p>
+    <a href="#contact" class="btn-primary">☀️ Get Free Quote</a>
+    <a href="https://wa.me/91XXXXXXXXXX?text=Hello%20Sumedhu%20Solutions!%20I%20am%20interested%20in%20solar%20installation." class="btn-secondary" target="_blank">💬 WhatsApp Us</a>
+  </div>
+  <div class="hero-image">
+    <div class="hero-img-box">☀️</div>
+  </div>
+</section>
+
+<!-- ===== TRUST BAR ===== -->
+<div class="trust-bar">
+  <div class="trust-item"><span class="trust-icon">✅</span> ISO 9001 Certified</div>
+  <div class="trust-item"><span class="trust-icon">🏆</span> 500+ Installations Done</div>
+  <div class="trust-item"><span class="trust-icon">📅</span> 5+ Years Experience</div>
+  <div class="trust-item"><span class="trust-icon">🔧</span> 10-Year Warranty</div>
+  <div class="trust-item"><span class="trust-icon">🇮🇳</span> MNRE Empanelled Vendor</div>
+</div>
+
+<!-- ===== SERVICES ===== -->
+<section id="services">
+  <div class="center">
+    <p class="section-tag">What We Offer</p>
+    <h2 class="section-title">Our Solar Services</h2>
+    <p class="section-sub">Complete end-to-end solar solutions for homes, businesses, and institutions across Odisha.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">🏠</div>
+      <h3>Residential Solar Installation</h3>
+      <p>Grid-tied rooftop solar systems for homes starting from 1 kW. We handle everything from site survey to commissioning. Average payback in 4–5 years.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🏢</div>
+      <h3>Commercial Solar Installation</h3>
+      <p>Large-scale solar for offices, factories, hospitals, schools & shopping complexes. Reduce electricity bills by up to 90% with custom-designed systems.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🔧</div>
+      <h3>Solar Maintenance & AMC</h3>
+      <p>Annual Maintenance Contracts to keep your solar system at peak efficiency. Includes regular cleaning, inverter checks, and performance monitoring.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">⚡</div>
+      <h3>Net Metering Assistance</h3>
+      <p>We handle all TPNODL/SOUTHCO/CESU/WESCO paperwork for net metering registration, so you earn credits for excess power sent to the grid.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🏛️</div>
+      <h3>PM Surya Ghar Yojana</h3>
+      <p>Get government subsidies up to ₹78,000 for your rooftop solar. We guide you through the full application on pmsuryaghar.gov.in — completely free assistance.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🔋</div>
+      <h3>Solar Battery Storage</h3>
+      <p>Off-grid and hybrid battery systems for uninterrupted power. Perfect for rural Odisha areas with frequent load shedding.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-img-box">🌞</div>
+    <div>
+      <p class="section-tag">Who We Are</p>
+      <h2 class="section-title">About Sumedhu Solutions</h2>
+      <p>Sumedhu Solutions was founded with a single mission: to make clean solar energy accessible and affordable for every household and business in Odisha. From the coastal districts to the tribal highlands — we bring sunshine to every rooftop.</p>
+      <div class="stats-row">
+        <div class="stat-box"><div class="stat-number">500+</div><div class="stat-label">Projects Completed</div></div>
+        <div class="stat-box"><div class="stat-number">5+</div><div class="stat-label">Years in Solar</div></div>
+        <div class="stat-box"><div class="stat-number">18+</div><div class="stat-label">Districts Covered</div></div>
+        <div class="stat-box"><div class="stat-number">₹2Cr+</div><div class="stat-label">Subsidies Claimed</div></div>
+      </div>
+      <ul class="about-points">
+        <li><span class="check">✅</span> <span><strong>Our Mission:</strong> Accelerate Odisha's shift to clean, renewable solar energy.</span></li>
+        <li><span class="check">✅</span> <span><strong>Our Vision:</strong> To power 10,000 Odishan homes with solar by 2027.</span></li>
+        <li><span class="check">✅</span> <span>Certified by MNRE & empanelled with OREDA (Odisha Renewable Energy Development Agency).</span></li>
+        <li><span class="check">✅</span> <span>Full subsidy processing — we handle all paperwork with DISCOM & central portal.</span></li>
+        <li><span class="check">✅</span> <span>Only Tier-1 solar panels from brands like Waaree, Luminous, and Vikram Solar used.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SOLAR SAVINGS CALCULATOR ===== -->
+<section id="calculator">
+  <div class="center">
+    <p class="section-tag">Plan Your Savings</p>
+    <h2 class="section-title">Solar Savings Calculator</h2>
+    <p class="section-sub" style="color:rgba(255,255,255,0.85);">Estimate your monthly savings and subsidy eligibility in seconds.</p>
+  </div>
+  <div class="calc-box">
+    <div class="calc-row">
+      <div class="calc-field">
+        <label>Monthly Electricity Bill (₹)</label>
+        <input type="number" id="bill" placeholder="e.g. 2000" min="0" />
+      </div>
+      <div class="calc-field">
+        <label>Rooftop Area Available (sq ft)</label>
+        <input type="number" id="area" placeholder="e.g. 300" min="0" />
+      </div>
+    </div>
+    <div class="calc-row">
+      <div class="calc-field">
+        <label>Property Type</label>
+        <select id="propType">
+          <option>Residential</option>
+          <option>Commercial</option>
+          <option>Industrial</option>
+        </select>
+      </div>
+      <div class="calc-field">
+        <label>District in Odisha</label>
+        <select id="district">
+          <option>Bhubaneswar (Khordha)</option>
+          <option>Cuttack</option>
+          <option>Puri</option>
+          <option>Berhampur</option>
+          <option>Rourkela</option>
+          <option>Sambalpur</option>
+          <option>Balasore</option>
+          <option>Other</option>
+        </select>
+      </div>
+    </div>
+    <button class="btn-primary" onclick="calculateSavings()" style="width:100%">⚡ Calculate My Savings</button>
+    <div class="calc-result" id="calcResult">
+      <div class="result-row"><span>Recommended System Size</span><span id="sysSize">–</span></div>
+      <div class="result-row"><span>Estimated Installation Cost</span><span id="instCost">–</span></div>
+      <div class="result-row"><span>Government Subsidy (PM Surya Ghar)</span><span id="subsidy">–</span></div>
+      <div class="result-row"><span>Net Cost After Subsidy</span><span id="netCost">–</span></div>
+      <div class="result-row"><span>Monthly Savings</span><span id="monthlySaving">–</span></div>
+      <div class="result-row"><span>💰 Annual Savings (approx.)</span><span id="annualSaving">–</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS GALLERY ===== -->
+<section id="projects">
+  <div class="center">
+    <p class="section-tag">Our Work</p>
+    <h2 class="section-title">Completed Projects</h2>
+    <p class="section-sub">A glimpse of solar installations we've completed across Odisha. Replace placeholder images with real project photos.</p>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-card">
+      <div class="gallery-img">🏠☀️</div>
+      <div class="gallery-info">
+        <h4>Residential 3kW – Bhubaneswar</h4>
+        <p>Grid-tied system for a family home in Patia. Monthly savings: ₹2,400.</p>
+        <span class="gallery-tag">Residential</span>
+      </div>
+    </div>
+    <div class="gallery-card">
+      <div class="gallery-img">🏭☀️</div>
+      <div class="gallery-info">
+        <h4>Industrial 50kW – Rourkela</h4>
+        <p>Rooftop solar for a manufacturing unit. Annual savings: ₹6.5 Lakh.</p>
+        <span class="gallery-tag">Industrial</span>
+      </div>
+    </div>
+    <div class="gallery-card">
+      <div class="gallery-img">🏫☀️</div>
+      <div class="gallery-info">
+        <h4>School 10kW – Puri</h4>
+        <p>Government school electrified through PM Surya Ghar Yojana assistance.</p>
+        <span class="gallery-tag">Institutional</span>
+      </div>
+    </div>
+    <div class="gallery-card">
+      <div class="gallery-img">🏪☀️</div>
+      <div class="gallery-info">
+        <h4>Commercial 20kW – Cuttack</h4>
+        <p>Shopping complex with complete net metering setup and DISCOM approval.</p>
+        <span class="gallery-tag">Commercial</span>
+      </div>
+    </div>
+    <div class="gallery-card">
+      <div class="gallery-img">🏡☀️</div>
+      <div class="gallery-info">
+        <h4>Off-Grid 2kW – Koraput</h4>
+        <p>Battery storage system for tribal household with no grid connectivity.</p>
+        <span class="gallery-tag">Off-Grid</span>
+      </div>
+    </div>
+    <div class="gallery-card">
+      <div class="gallery-img">🏗️☀️</div>
+      <div class="gallery-info">
+        <h4>Housing Society 100kW – Bhubaneswar</h4>
+        <p>Common area solar for a 200-flat housing society in Nayapalli.</p>
+        <span class="gallery-tag">Society</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PM SURYA GHAR SUBSIDY BANNER ===== -->
+<div style="padding: 40px 0;">
+  <div class="subsidy-banner">
+    <div>
+      <h2>🏛️ Claim Up to ₹78,000 Government Subsidy!</h2>
+      <p>Under PM Surya Ghar: Muft Bijli Yojana, Odisha households can get 40% subsidy on rooftop solar installation and up to 300 units of free electricity every month. We handle the entire application process for FREE.</p>
+    </div>
+    <a href="#contact" class="btn-white">Apply Now →</a>
+  </div>
+</div>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section id="testimonials">
+  <div class="center">
+    <p class="section-tag">Customer Stories</p>
+    <h2 class="section-title">What Our Customers Say</h2>
+    <p class="section-sub">500+ happy customers across 18+ districts of Odisha trust Sumedhu Solutions.</p>
+  </div>
+  <div class="testimonials-grid">
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">"Sumedhu Solutions installed a 3kW system in our Bhubaneswar home. Our electricity bill dropped from ₹3,200 to ₹400. They also helped us get the full ₹78,000 subsidy with zero hassle!"</p>
+      <div class="testi-author">
+        <div class="testi-avatar">R</div>
+        <div><div class="testi-name">Ramesh Panigrahi</div><div class="testi-location">Patia, Bhubaneswar</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">"We got a 20kW system for our factory in Cuttack. The net metering process was handled entirely by their team. Highly professional and on-time delivery. Saving ₹45,000 per month now!"</p>
+      <div class="testi-author">
+        <div class="testi-avatar">S</div>
+        <div><div class="testi-name">Sarojini Sahoo</div><div class="testi-location">Cuttack Industrial Area</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">"Being from Koraput with no grid power, their off-grid solar battery system changed our lives. Very affordable and their team explained everything in Odia language. Best investment ever."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">M</div>
+        <div><div class="testi-name">Mangala Pradhan</div><div class="testi-location">Koraput</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★☆</div>
+      <p class="testi-text">"Sumedhu team was very prompt and their AMC service is excellent. They cleaned our panels and fixed a minor inverter issue within 24 hours. Truly reliable after-sales support."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">B</div>
+        <div><div class="testi-name">Bijaya Kumar Nayak</div><div class="testi-location">Berhampur</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">"Our school in Puri now runs fully on solar. Sumedhu helped us apply under the government scheme and completed installation in just 7 days. Students now have uninterrupted power for digital classes."</p>
+      <div class="testi-author">
+        <div class="testi-avatar">P</div>
+        <div><div class="testi-name">Pradeep Jena</div><div class="testi-location">Puri</div></div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <p class="testi-text">"Very transparent pricing — no hidden charges. From site survey to commissioning took exactly 12 days. Their WhatsApp support is super responsive even on weekends!"</p>
+      <div class="testi-author">
+        <div class="testi-avatar">A</div>
+        <div><div class="testi-name">Anamika Das</div><div class="testi-location">Sambalpur</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== BLOG ===== -->
+<section id="blog">
+  <div class="center">
+    <p class="section-tag">Solar Tips & News</p>
+    <h2 class="section-title">Solar Energy Tips for Odisha</h2>
+    <p class="section-sub">Stay informed with the latest solar news, tips, and government updates for Odisha homes and businesses.</p>
+  </div>
+  <div class="blog-grid">
+    <div class="blog-card">
+      <div class="blog-img">💡</div>
+      <div class="blog-body">
+        <span class="blog-tag">Savings Tips</span>
+        <h3>How to Save ₹30,000/Year on Electricity in Odisha</h3>
+        <p>A 2kW solar system can offset most of a typical Odishan family's electricity bill. Here's a practical guide on sizing, costs, and payback period.</p>
+        <p class="blog-meta">📅 February 2026 · 5 min read</p>
+      </div>
+    </div>
+    <div class="blog-card">
+      <div class="blog-img">🏛️</div>
+      <div class="blog-body">
+        <span class="blog-tag">Government Schemes</span>
+        <h3>PM Surya Ghar Yojana: Complete Guide for Odisha 2025–26</h3>
+        <p>Odisha aims to cover 3 lakh families by 2027. Here's how to apply, eligibility, documents needed, and how Sumedhu helps you claim the full ₹78,000 subsidy.</p>
+        <p class="blog-meta">📅 January 2026 · 7 min read</p>
+      </div>
+    </div>
+    <div class="blog-card">
+      <div class="blog-img">🌦️</div>
+      <div class="blog-body">
+        <span class="blog-tag">Climate & Solar</span>
+        <h3>Does Odisha's Monsoon Affect Solar Panel Output?</h3>
+        <p>Odisha receives 300+ sunny days per year. Even during the monsoon, modern panels generate 30–50% output. Here's what to expect season-by-season.</p>
+        <p class="blog-meta">📅 December 2025 · 4 min read</p>
+      </div>
+    </div>
+    <div class="blog-card">
+      <div class="blog-img">🔧</div>
+      <div class="blog-body">
+        <span class="blog-tag">Maintenance</span>
+        <h3>5 Solar Panel Maintenance Tips for Coastal Odisha</h3>
+        <p>Salt-laden coastal air can reduce panel efficiency. Learn how to maintain panels in Puri, Paradip, Berhampur, and other coastal districts for maximum output.</p>
+        <p class="blog-meta">📅 November 2025 · 4 min read</p>
+      </div>
+    </div>
+    <div class="blog-card">
+      <div class="blog-img">⚡</div>
+      <div class="blog-body">
+        <span class="blog-tag">Net Metering</span>
+        <h3>How Net Metering Works in Odisha: Earn Money from Your Panels</h3>
+        <p>Understand how Odisha DISCOMs (CESU, TPNODL, SOUTHCO, WESCO) handle net metering billing and how to earn credits on your monthly statement.</p>
+        <p class="blog-meta">📅 October 2025 · 6 min read</p>
+      </div>
+    </div>
+    <div class="blog-card">
+      <div class="blog-img">🌿</div>
+      <div class="blog-body">
+        <span class="blog-tag">Environment</span>
+        <h3>Going Solar in Odisha: Your Carbon Footprint Impact</h3>
+        <p>A 3kW solar system offsets approximately 3.6 tonnes of CO₂ per year — equivalent to planting 150+ trees. Calculate your personal environmental contribution.</p>
+        <p class="blog-meta">📅 September 2025 · 3 min read</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact">
+  <div class="center">
+    <p class="section-tag">Get In Touch</p>
+    <h2 class="section-title">Contact Sumedhu Solutions</h2>
+    <p class="section-sub">Serving all 30 districts of Odisha. Request a free site survey and quote today.</p>
+  </div>
+  <div class="contact-grid">
+    <div class="contact-info">
+      <h3>📍 Reach Us</h3>
+      <div class="contact-item">
+        <div class="contact-item-icon">📞</div>
+        <div class="contact-item-text">
+          <strong>Phone / WhatsApp</strong>
+          <!-- REPLACE: Add your actual phone number below -->
+          <span>+91 7751033858</span>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon">✉️</div>
+        <div class="contact-item-text">
+          <strong>Email</strong>
+          <!-- REPLACE: Add your actual email below -->
+          <span>info@sumedhu.in</span>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon">📍</div>
+        <div class="contact-item-text">
+          <strong>Office Address</strong>
+          <!-- REPLACE: Add your actual address below -->
+          <span>Sumedhu Solutions, [Your Address], Bhubaneswar, Odisha – 751001</span>
+        </div>
+      </div>
+      <div class="contact-item">
+        <div class="contact-item-icon">🕘</div>
+        <div class="contact-item-text">
+          <strong>Business Hours</strong>
+          <span>Mon–Sat: 9:00 AM – 8:30 PM | Sun: 10:00 AM – 2:00 PM</span>
+        </div>
+      </div>
+      <!-- REPLACE: Change XXXXXXXXXX to your WhatsApp number (with country code, no +) -->
+      <a href="https://wa.me/917751033858?text=Hello%20Sumedhu%20Solutions!%20I%20need%20a%20free%20solar%20quote." class="wa-btn" target="_blank">
+        💬 Chat on WhatsApp
+      </a>
+      <!-- REPLACE: Replace the src below with actual Google Maps embed URL for your location -->
+      <div class="map-box">
+        📍 <br/><br/>
+        <strong>Google Maps Embed Placeholder</strong><br/>
+        Replace this div with an &lt;iframe&gt; from Google Maps.<br/>
+        Go to maps.google.com → Search your address → Share → Embed a map → Copy iframe code.
+      </div>
+    </div>
+    <div class="contact-form">
+      <h3>📋 Request Free Quote</h3>
+      <!-- REPLACE: Change the formspree action URL below with your own Formspree endpoint -->
+      <!-- Sign up free at https://formspree.io, create a form, get your endpoint URL -->
+      <form id="quoteForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Full Name *</label>
+            <input type="text" name="name" placeholder="Ramesh Panigrahi" required />
+          </div>
+          <div class="form-group">
+            <label>Phone Number *</label>
+            <input type="tel" name="phone" placeholder="+91 7751033858" required />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Email Address</label>
+          <input type="email" name="email" placeholder="suryakanta.nayak@email.com" />
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label>City / District *</label>
+            <select name="city" required>
+              <option value="">Select District</option>
+              <option>Bhubaneswar (Khordha)</option>
+              <option>Cuttack</option>
+              <option>Puri</option>
+              <option>Berhampur (Ganjam)</option>
+              <option>Rourkela (Sundargarh)</option>
+              <option>Sambalpur</option>
+              <option>Balasore</option>
+              <option>Baripada (Mayurbhanj)</option>
+              <option>Koraput</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Installation Type *</label>
+            <select name="type" required>
+              <option value="">Select Type</option>
+              <option>Residential (Home)</option>
+              <option>Commercial (Office/Shop)</option>
+              <option>Industrial (Factory)</option>
+              <option>Institutional (School/Hospital)</option>
+              <option>Agriculture</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Approximate Requirement</label>
+          <select name="requirement">
+            <option>1–2 kW (Small Home)</option>
+            <option>3–5 kW (Medium Home / Small Office)</option>
+            <option>5–10 kW (Large Home / Medium Office)</option>
+            <option>10–50 kW (Commercial)</option>
+            <option>50 kW+ (Industrial / Large Commercial)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Message / Special Requirements</label>
+          <textarea name="message" placeholder="Tell us about your property, current electricity bill, or any specific requirements..."></textarea>
+        </div>
+        <button type="submit" class="submit-btn">☀️ Request Free Site Survey</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="logo" style="color: var(--orange);">
+        <div class="logo-icon">☀️</div>
+        <span>Sumedhu Solutions</span>
+      </div>
+      <p>Powering Odisha with clean, affordable solar energy. MNRE empanelled. OREDA registered. Trusted by 500+ Odishan families and businesses.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#services">Residential Solar</a></li>
+        <li><a href="#services">Commercial Solar</a></li>
+        <li><a href="#services">Solar AMC</a></li>
+        <li><a href="#services">Net Metering</a></li>
+        <li><a href="#services">PM Surya Ghar Yojana</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Service Areas</h4>
+      <ul>
+        <li><a href="#contact">Bhubaneswar</a></li>
+        <li><a href="#contact">Cuttack</a></li>
+        <li><a href="#contact">Puri</a></li>
+        <li><a href="#contact">Berhampur</a></li>
+        <li><a href="#contact">Rourkela</a></li>
+        <li><a href="#contact">All 30 Districts</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 Sumedhu Solutions. All Rights Reserved. | Bhubaneswar, Odisha, India | <a href="#" style="color:var(--orange)">Privacy Policy</a></p>
+  </div>
+</footer>
+
+<!-- ===== WHATSAPP FLOAT BUTTON ===== -->
+<!-- REPLACE: Change 91XXXXXXXXXX to your WhatsApp number -->
+<a href="https://wa.me/91XXXXXXXXXX?text=Hello%20Sumedhu%20Solutions!%20I%20want%20a%20free%20solar%20quote." class="wa-float" target="_blank" rel="noopener">
+  <span class="wa-tooltip">Chat with us!</span>
+  💬
+</a>
+
+<!-- ===== JAVASCRIPT ===== -->
+<script>
+  // Mobile Menu Toggle
+  function toggleMenu() {
+    document.getElementById('navLinks').classList.toggle('open');
+  }
+  // Close menu on link click
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+      document.getElementById('navLinks').classList.remove('open');
+    });
+  });
+
+  // Solar Savings Calculator
+  function calculateSavings() {
+    const bill = parseFloat(document.getElementById('bill').value) || 2000;
+    const area = parseFloat(document.getElementById('area').value) || 200;
+    const propType = document.getElementById('propType').value;
+
+    // kW from bill (approx ₹7/unit in Odisha DISCOM)
+    const monthlyUnits = bill / 7;
+    const recKW = Math.max(1, Math.min(Math.round(monthlyUnits / 120), Math.floor(area / 80)));
+
+    // Cost: ~₹50,000 per kW (installed)
+    const installCost = recKW * 50000;
+
+    // Subsidy
+    let subsidyAmt = 0;
+    if (propType === 'Residential') {
+      if (recKW <= 2) subsidyAmt = recKW * 30000;
+      else subsidyAmt = 78000;
+    }
+
+    const netCost = installCost - subsidyAmt;
+    const monthlySave = bill * 0.80;
+    const annualSave = monthlySave * 12;
+
+    document.getElementById('sysSize').textContent = recKW + ' kW';
+    document.getElementById('instCost').textContent = '₹' + installCost.toLocaleString('en-IN');
+    document.getElementById('subsidy').textContent = subsidyAmt > 0 ? '₹' + subsidyAmt.toLocaleString('en-IN') : 'Not applicable (Commercial)';
+    document.getElementById('netCost').textContent = '₹' + netCost.toLocaleString('en-IN');
+    document.getElementById('monthlySaving').textContent = '₹' + Math.round(monthlySave).toLocaleString('en-IN') + '/month';
+    document.getElementById('annualSaving').textContent = '₹' + Math.round(annualSave).toLocaleString('en-IN') + '/year';
+    document.getElementById('calcResult').classList.add('show');
+  }
+
+  // Smooth active nav highlight on scroll
+  const sections = document.querySelectorAll('section[id], #home');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(sec => {
+      if (window.scrollY >= sec.offsetTop - 120) current = sec.getAttribute('id');
+    });
+    document.querySelectorAll('.nav-links a').forEach(a => {
+      a.style.color = a.getAttribute('href') === '#' + current ? 'var(--orange)' : '';
+    });
+  });
+</script>
+
+</body>
+</html>
